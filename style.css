@@ -1,0 +1,1366 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Top Bar */
+.top-bar {
+  background-color: #0b2342;
+  color: #fff;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 300px; 
+}
+
+
+.top-left {
+  display: flex;
+  gap: 20px; 
+}
+
+.top-left span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.top-center {
+  display: flex;
+  align-items: center;
+  gap: 5px; 
+}
+
+
+.top-right {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+.top-right a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Navbar */
+.navbar {
+  background: transparent;
+  position: absolute;
+  top: 35px; 
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 300px;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar .logo {
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar .nav-links li {
+  position: relative;
+}
+
+.navbar .nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 5px 0;
+  transition: color 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.navbar .nav-links li a:hover {
+  color: #ffcc00;
+}
+
+.navbar .nav-links li .dropdown {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background-color: #123182;
+  list-style: none;
+  padding: 15px 0;
+  border-radius: 4px;
+  min-width: 150px;
+  z-index: 100;
+}
+
+.navbar .nav-links li:hover .dropdown {
+  display: block;
+}
+
+.navbar .nav-links li .dropdown li a {
+  padding: 8px 15px;
+  display: block;
+  color: #fff;
+}
+
+.navbar .nav-links li .dropdown li a:hover {
+  background-color: #0b2342;
+  color: #ffcc00;
+}
+
+.navbar .Butoni {
+  background-color: #fff;
+  color: #123182;
+  padding: 8px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.navbar .Butoni:hover {
+  background-color: #ffcc00;
+  color: #123182;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Hero */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 85vh;
+    background-image: url("library/Bacground.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 40px 300px; 
+    overflow: hidden;
+}
+
+.plane {
+    position: absolute;
+    width: 120px;
+    top: 20%;
+    left: -150px;
+    animation: fly 10s linear infinite;
+    filter: drop-shadow(2px 4px 4px rgba(0,0,0,0.3));
+    z-index: 1; 
+}
+
+
+@keyframes fly {
+    0%   { left: -150px; top: 20%; transform: rotate(0deg); }
+    20%  { top: 15%; transform: rotate(-10deg); }
+    40%  { top: 25%; transform: rotate(10deg); }
+    60%  { top: 18%; transform: rotate(-5deg); }
+    80%  { top: 22%; transform: rotate(5deg); }
+    100% { left: 100vw; top: 20%; transform: rotate(0deg); }
+}
+
+
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 40, 120, 0.75);
+    backdrop-filter: blur(2px);
+    z-index: 1;
+}
+
+
+.permbajtja {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    color: #ffffff;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;  
+    text-align: left;         
+}
+
+
+.slogan-udhetimi {
+    font-size: 14px;
+    margin-bottom: 16px;
+    opacity: 1;
+    color: #ffffff;
+    text-align: left;
+}
+
+
+.permbajtja h1 {
+    font-size: 44px;
+    line-height: 1.08;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #ffffff;
+    text-align: left;
+}
+
+
+.informacioni {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    max-width: 520px;
+    opacity: 1;
+    color: #ffffff;
+    text-align: left;
+}
+
+
+
+.butoni1 {
+    display: inline-block;
+    padding: 12px 34px;     
+    background: #ffffff;
+    color: #0a2878;
+    border-radius: 30px;
+    font-weight: 600;      
+    font-size: 16px;       
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+
+.butoni1:hover {
+    opacity: 0.85;
+}
+
+
+.forma-dekorative {
+    position: absolute;
+    right: 300px;
+    width: 380px;
+    height: 430px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+
+.forma-dekorative::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 430px;
+    background: #dce3ff;
+    border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+    z-index: 1;
+
+   
+    box-shadow: 
+        0 0 0 12px rgba(255,255,255,0.05) inset,
+        0 10px 25px rgba(0,0,0,0.35);
+}
+
+.inner-shape3 {
+    position: absolute;
+    width: 340px;
+    height: 390px;
+    background: rgba(60, 90, 200, 0.25);
+    border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+    overflow: hidden;
+    z-index: 2;
+}
+
+
+.inner-shape3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Rreth-nesh */
+.rreth-nesh{
+    padding: 40px 300px;  
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px; 
+}
+
+
+.kornize-foto {
+    position: relative;
+    width: 380px;
+    height: 430px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.kornize-foto::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 430px;
+    background: #eef1ff;
+    border-radius: 58% 42% 60% 40% / 50% 58% 42% 50%;
+    z-index: 1;
+}
+
+
+.inner-shape2 {
+    position: absolute;
+    width: 340px;
+    height: 390px;
+    background: #0a476e;
+    border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+    overflow: hidden;
+    z-index: 2;
+}
+
+
+.inner-shape2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.seksion-permbajtjeje {
+    max-width: 500px; 
+    text-align: left;  
+}
+
+
+.nentitull {
+    color: #5d6a7e;
+    text-transform: uppercase;
+    font-size: 12px;  
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-size: 24px; 
+    color: #071c42;
+    margin: 8px 0 15px;  
+}
+
+
+p {
+    line-height: 1.45;  
+    margin-bottom: 12px;
+    color: #3f4e65;
+    font-size: 14px; 
+}
+
+.butoni2 {
+    display: inline-block;
+    background: #003399;
+    color: #ffffff;
+    padding: 10px 22px;  
+    border-radius: 25px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.butoni2:hover {
+    background: #001fb3;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Statistikat */
+.statistika {
+    background: #00113A;
+    padding: 40px 300px;       
+    color: #fff;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subtitle {
+    color: #3f8cff;
+    text-transform: uppercase;
+    font-size: 12px;            
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 30px;         
+    margin-top: 8px;
+}
+
+.numra-udhetimesh{
+    display: flex;
+    gap: 60px;                 
+}
+.numra-udhetimesh-box {
+    text-align: center;
+}
+
+.numra-udhetimesh-boxi {
+    font-size: 30px;            
+    color: #3f8cff;
+    margin-bottom: 8px;
+}
+
+.numra-udhetimesh {
+    font-size: 30px;           
+    margin: 8px 0 5px;
+    font-weight: 700;
+}
+
+.numra-udhetimesh p {
+    margin: 0;
+    font-size: 14px;          
+    opacity: 0.8;
+    color:#ffffff;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* --- Sherbimet --- */
+
+.sherbimet {
+    text-align: center;
+    padding: 40px 300px;    
+}
+
+
+.nentitulli {
+    color: #6d6d6d;
+    font-size: 14px;         
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+
+.titull-sherbimet{
+    font-size: 24px;         
+    font-weight: 700;
+    margin-bottom: 10px;
+    line-height: 1.3;       
+    color: #0b1d44;          
+}
+
+
+.pershkrimi-sherbimit{
+    color: #555;
+    max-width: 620px;
+    margin: 0 auto 30px auto; 
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+
+.grid-sherbimesh {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;              
+}
+
+.kartela-sherbimi {
+    padding: 25px 20px;     
+    border-radius: 12px;
+    background: #f8f8ff;
+    transition: 0.3s;
+    border: 1px solid #e6e6e6;
+}
+
+.kartela-sherbimi i {
+    font-size: 32px;        
+    color: #3563E9;
+    margin-bottom: 10px;
+}
+
+.kartela-sherbimi h3 {
+    font-size: 17px;      
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.kartela-sherbimi a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #3563E9;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.kartela-sherbimi:hover {
+    transform: translateY(-4px);
+    background: #ffffff;
+    box-shadow: 0px 6px 25px rgba(0, 0, 0, 0.08);
+}
+.teksti-shtese {
+    display: none;
+    margin-top: 10px;
+    color: #444;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+
+
+
+
+
+
+
+/* --- Pse Ne --- */
+.pse_ne {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 40px 300px;
+    gap: 120px; 
+    position: relative;
+    text-align: left;
+}
+
+
+
+.pse_ne_teksti {
+    max-width: 420px;
+    
+}
+
+.nentitulli_pse_ne {
+    color: #0a2878;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.titulli_pse_ne {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #0a1a3b;
+    margin-bottom: 18px;
+}
+
+.paragrafi_pse_ne {
+    font-size: 15px;
+    line-height: 1.55;
+    color: #4a4a4a;
+}
+
+.foto_pse_ne {
+    position: relative;
+    width: 380px;
+    height: 430px;
+}
+
+.foto_pse_ne::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 430px;
+    background: #eef1ff;
+    border-radius: 58% 42% 60% 40% / 50% 58% 42% 50%;
+    z-index: 1;
+}
+
+.inner-shape {
+    position: absolute;
+    top: 20px;           
+    left: 20px;
+    width: 340px;
+    height: 390px;
+    background: #0a476e;
+    border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.inner-shape img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pjesa_progresitt {
+    position: relative;
+    margin-top: 30px;    
+    height: 120px;      
+}
+
+
+
+.vija {
+    width: 100%;
+    height: 1px;
+    background: #dcdcdc;
+    margin: 25px 0 40px 0;   
+}
+
+.rrethi {
+    width: 95px;
+    height: 95px;
+    border: 10px solid #0a2b8c;
+    border-top-color: #d6d9ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0;         
+    bottom: 0;
+}
+
+.rrethi span {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0a2b8c;
+}
+
+.pjesa_tekstit {
+    position: absolute;
+    left: 125px;     
+    bottom: 22px;  
+}
+
+
+
+
+
+
+
+/* Procesi*/
+
+.procesi {
+    text-align: center;
+    padding: 40px 300px; 
+    background: #f5f6fa;
+}
+
+.procesi .nen_titull {
+    font-size: 0.8rem; 
+    color: #4a4a6a;
+    margin-bottom: 8px;
+    font-weight: 500;
+    
+}
+
+
+.procesi .titulli_procesit {
+    font-size: 1.7rem; 
+    font-weight: 700;
+    color: #0b1d44;
+    margin-bottom: 40px; 
+    line-height: 1.3;
+    
+}
+
+
+.grid-procesi {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 80px; 
+    position: relative;
+    
+}
+
+.grid-procesi::before {
+    content: "";
+    position: absolute;
+    top: 32px;
+    left: 12%;
+    width: 76%;
+    height: 2px;
+    border-top: 2px dashed #cbd3e1;
+    z-index: 1;
+}
+
+
+.hapi-procesit {
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    max-width: 170px;
+}
+
+
+.hapi-procesit h3 {
+    margin-top: 14px;
+    font-size: 1rem; 
+    color: #071e4e;
+    font-weight: 600;
+}
+
+
+.hapi-procesit p {
+    font-size: 0.78rem; 
+    color: #555c75;
+    margin-top: 6px;
+    line-height: 1.4;
+}
+
+
+.numri {
+    width: 50px;   
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #d9d9e6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    font-size: 1rem; 
+    font-weight: 600;
+    color: #0b1d44;
+}
+
+
+.numri.aktiv {
+    background: #0037b3;
+    color: #fff;
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+
+/* Ekipi */
+.ekipi {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px 300px;
+    gap: 60px;
+}
+
+.pjesa-ekipit {
+    max-width: 360px;
+    text-align: left; 
+}
+
+.pjesa-ekipit .titulli-ekipit{
+    color: #003399;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+}
+
+
+.pjesa-ekipit h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #071e4e;
+    margin: 0 0 12px 0;
+    line-height: 1.25;
+}
+
+.pjesa-ekipit .pershkrimi-ekipit {
+    color: #57627a;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    margin-bottom: 18px;
+}
+
+.pjesa-ekipit ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pjesa-ekipit ul li {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    color: #071e4e;
+}
+
+.pjesa-ekipit ul li::before {
+    content: "✔";
+    color: #003399;
+    font-weight: bold;
+    margin-right: 8px;
+    font-size: 0.85rem;
+}
+
+.butoni-ekipit{
+    display: inline-block;
+    background: #003399;
+    color: #ffffff;
+    padding: 8px 22px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 18px;     
+    transition: 0.2s;
+}
+
+.butoni-ekipit:hover {
+    background: #00246a;
+}
+
+.anetaret-ekipit {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px 40px;
+}
+
+.anetaret {
+    text-align: center;
+}
+
+.anetaret img {
+    width: 110px;  
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.anetaret h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #071e4e;
+    margin-bottom: 3px;
+}
+
+.anetaret p {
+    color: #57627a;
+    font-size: 12px; 
+}
+
+
+
+
+
+
+/* Ofertat */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fc; 
+  color: #0d1b3e;
+  text-align: center;
+}
+
+
+.Titulli {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6f7a95;
+  margin: 40px 0 8px 0;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin: 0 0 25px 0;
+  font-weight: 700;
+  color: #0d1b3e;
+}
+
+
+.zona-cmimeve {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  margin: 40px auto;
+  flex-wrap: nowrap;
+}
+
+.karta {
+  background: #ffffff;
+  width: 250px;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: 0.25s;
+}
+
+.karta:hover {
+  transform: translateY(-5px);
+}
+
+.karta.speciale {
+  border: 1.7px solid #002b7f;
+}
+
+.cmimi {
+  font-size: 1.7rem;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.butoni-paketes{
+  display: inline-block;
+  padding: 8px 18px;
+  margin-top: 15px;
+  border-radius: 25px;
+  border: 1.7px solid #002b7f;
+  background: none;
+  color: #002b7f;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 0.85rem;
+}
+
+.butoni-paketes:hover {
+  background: #002b7f;
+  color: white;
+}
+
+.butoni-primar {
+  
+  display: inline-block;
+  padding: 8px 18px;
+  margin-top: 15px;
+  border-radius: 25px;
+  border: 1.7px solid #002fa7; 
+  background-color: #002fa7; 
+  color: #ffffff; 
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s; 
+}
+.butoni-primar:hover {
+  background-color: #001f5f; 
+  transform: scale(1.05); 
+}
+
+
+.karta ul {
+  text-align: left;
+  margin-top: 15px;
+  line-height: 1.5;
+  list-style: none;
+  padding: 0;
+  font-size: 0.85rem;
+}
+
+.karta ul li::before {
+  content: "✔ ";
+  color: #002b7f;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Pyetjet e shpeshta*/
+.pyetje-te-shpeshta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 40px 300px;
+  font-family: "Poppins", sans-serif;
+  text-align: left;
+}
+
+.pjesa-pytjeve {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;  
+  align-items: flex-start;       
+  text-align: left;             
+}
+
+.pjesa-pytjeve .info {
+  color: #0d2b8b;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.pjesa-pytjeve h1 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #001b4e;
+  margin-bottom: 18px;
+}
+
+.pjesa-pytjeve p {
+  max-width: 350px;
+  color: #5d6475;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.butoni-pyetjeve {
+  display: inline-block;
+  width: fit-content;
+  background:#003399;
+  color: white;
+  padding: 12px 32px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+.butoni-pyetjeve:hover {
+  background: #0039cc;
+}
+
+.pyetjet {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.pyetje {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e5e9f2;
+  overflow: hidden;
+  transition: 0.25s;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.pyetje:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+}
+.Pyetja {
+  padding: 18px 22px;
+  width: 100%;
+  border: none;
+  background: none;
+  text-align: left;
+  font-size: 17px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  color: #001b4e;
+}
+
+.ikona {
+  font-size: 22px;
+  font-weight: 500;
+  color: #0a45ff;
+  transition: 0.2s;
+}
+
+.pergjigje {
+  padding: 0 22px 18px 22px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #505b72;
+  display: none;
+}
+
+.pyetje.hapura .pergjigje {
+  display: block;
+}
+
+.pyetje.hapura .ikona {
+  transform: rotate(180deg);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Abonohu */
+.abonohu {
+    background: #000F3F;
+    padding: 70px 20px; 
+    text-align: center;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+.abonohu  .njoftime {
+    font-size: 0.75rem; 
+    color: #4A7CFF;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.abonohu  h1 {
+    font-size: 1.9rem; 
+    margin-bottom: 25px;
+    line-height: 1.25;
+    color: #ffffff;
+}
+
+.forma_abonohu {
+    display: inline-flex;
+    align-items: center;
+    background: #001A5A;
+    padding: 4px;         
+    border-radius: 35px;
+    border: 1.6px solid #4A7CFF; 
+}
+
+.forma_abonohu input {
+    padding: 10px 14px; 
+    width: 230px;        
+    border: none;
+    border-radius: 35px;
+    outline: none;
+    background: transparent;
+    color: #ffffff;
+    font-size: 0.85rem;  
+}
+.forma_abonohu input::placeholder {
+    color: #d5dbff;
+}
+
+.forma_abonohu button {
+    background: #0A3CFF;
+    border: none;
+    padding: 10px 20px; 
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 35px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.forma_abonohu button:hover {
+    background: #072ccc;
+}
+
+
+
+
+
+
+
+
+
+/* Footer */
+
+.footer {
+    width: 100%;
+    background: #ffffff;
+    padding:   0; 
+    font-family: "Poppins", sans-serif;
+    color: #1a1a1a;
+    text-align: left;
+}
+
+.footer-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 300px; 
+}
+
+
+.top-boxes {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 40px; 
+    align-items: stretch;
+}
+
+
+.top-boxes .box {
+    background: #f9fbff;
+    border-radius: 6px;
+    padding: 6px 12px;  
+    display: flex;
+    align-items: center;
+    width: 30%; 
+    gap: 8px;   
+    border: 1px solid #e2e8f0;
+    transition: 0.25s;
+}
+
+.top-boxes .box:hover {
+    border-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+.icon-circle {
+    width: 36px;
+    height: 36px;
+    background: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 15px;
+}
+.top-boxes .box h4 {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.top-boxes .box p {
+    font-size: 12px;
+    margin: 0;
+    color: #555;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.rreth-nesh-footer {
+    width: 30%;
+}
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0d2e9c;
+    margin-bottom: 15px;
+}
+.socials a i {
+    background: #f1f1f1;
+    padding: 8px;   
+    border-radius: 50%;
+    margin-right: 8px;
+    cursor: pointer;
+    font-size: 15px; 
+    color: #333;
+    transition: 0.3s;
+}
+
+.socials a i:hover {
+    background: #2563eb;
+    color: #fff;
+}
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+    text-align: left;
+}
+
+.footer-links div h3 {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.footer-links div a {
+    display: block;
+    margin-bottom: 6px;
+    color: #1a1a1a;
+    text-decoration: none;
+    font-size: 13px; 
+}
+
+.footer-links div a:hover {
+    color: #2563eb;
+}
+
+.butoni_footer {
+    text-align: center;
+    padding: 8px 0; 
+    color: #555;
+    border-top: 1px solid #eaeaea;
+    font-size: 13px;
+}
+
